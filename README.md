@@ -22,3 +22,6 @@ A web-based Pharmacy Management System developed using PHP, MySQL, HTML, CSS, an
 - PHP
 - MySQL
 - Apache Server (XAMPP or AppServ)
+
+### Screenshots
+<img width="1535" height="697" alt="image" src="https://github.com/user-attachments/assets/d58ee95b-e96d-4bea-9eda-75734d88e958" />
